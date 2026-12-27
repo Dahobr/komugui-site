@@ -22,6 +22,10 @@
   .verso { font-style: italic; color: #8a7a55; border-left: 4px solid #d9a93a; padding-left: 14px; margin: 18px 0 0; }
   .aviso { background: #ebd9a6; border-radius: 10px; padding: 12px 16px; margin-top: 20px; text-align: center; font-weight: 600; }
   footer { text-align: center; color: #8a7a55; font-size: .9rem; margin-top: 40px; }
+  .videos { display: flex; flex-wrap: wrap; gap: 24px; justify-content: center; margin-top: 8px; }
+  .video { flex: 1 1 260px; max-width: 320px; text-align: center; }
+  .video video { width: 100%; height: auto; aspect-ratio: 9 / 16; border-radius: 14px; background: #40331a; box-shadow: 0 4px 14px rgba(64,51,26,.18); }
+  .video p { margin: 10px 0 0; font-weight: 600; color: #8a6d1f; }
   a { color: #8a6d1f; }
 </style>
 </head>
@@ -53,6 +57,27 @@
     <li><strong>Localização sob controle:</strong> se o GPS marcar o lugar errado, escolha o endereço certo numa lista de sugestões.</li>
     <li><strong>Cópia de segurança:</strong> exporte os seus registros e restaure em outro celular.</li>
   </ul>
+</section>
+
+<section>
+  <h2>Veja como usar</h2>
+  <p>Dois vídeos curtos mostram o passo a passo do cadastro de uma pessoa ou família.</p>
+  <div class="videos">
+    <div class="video">
+      <video controls playsinline preload="metadata" poster="videos/caso1-capa.jpg">
+        <source src="videos/caso1-no-local.mp4" type="video/mp4">
+        Seu navegador não consegue reproduzir este vídeo.
+      </video>
+      <p>Caso 1: registrando no local</p>
+    </div>
+    <div class="video">
+      <video controls playsinline preload="metadata" poster="videos/caso2-capa.jpg">
+        <source src="videos/caso2-depois.mp4" type="video/mp4">
+        Seu navegador não consegue reproduzir este vídeo.
+      </video>
+      <p>Caso 2: registrando depois</p>
+    </div>
+  </div>
 </section>
 
 <section>
