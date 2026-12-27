@@ -24,7 +24,7 @@
   footer { text-align: center; color: #8a7a55; font-size: .9rem; margin-top: 40px; }
   .videos { display: flex; flex-wrap: wrap; gap: 24px; justify-content: center; margin-top: 8px; }
   .video { flex: 1 1 260px; max-width: 320px; text-align: center; }
-  .video video { width: 100%; height: auto; aspect-ratio: 9 / 16; border-radius: 14px; background: #40331a; box-shadow: 0 4px 14px rgba(64,51,26,.18); }
+  .video iframe { width: 100%; height: auto; aspect-ratio: 9 / 16; border-radius: 14px; border: 0; background: #40331a; box-shadow: 0 4px 14px rgba(64,51,26,.18); }
   .video p { margin: 10px 0 0; font-weight: 600; color: #8a6d1f; }
   a { color: #8a6d1f; }
 </style>
@@ -64,17 +64,11 @@
   <p>Dois vídeos curtos mostram o passo a passo do cadastro de uma pessoa ou família.</p>
   <div class="videos">
     <div class="video">
-      <video controls playsinline preload="metadata" poster="videos/caso1-capa.jpg">
-        <source src="videos/caso1-no-local.mp4" type="video/mp4">
-        Seu navegador não consegue reproduzir este vídeo.
-      </video>
+      <iframe src="https://www.youtube.com/embed/U49zZvEKEY4?rel=0&amp;playsinline=1" title="Komugui – Caso 1: registrando no local" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
       <p>Caso 1: registrando no local</p>
     </div>
     <div class="video">
-      <video controls playsinline preload="metadata" poster="videos/caso2-capa.jpg">
-        <source src="videos/caso2-depois.mp4" type="video/mp4">
-        Seu navegador não consegue reproduzir este vídeo.
-      </video>
+      <iframe src="https://www.youtube.com/embed/NevttKyp4-M?rel=0&amp;playsinline=1" title="Komugui – Caso 2: registrando depois" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
       <p>Caso 2: registrando depois</p>
     </div>
   </div>
